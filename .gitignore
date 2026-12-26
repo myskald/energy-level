@@ -1,0 +1,13 @@
+/build/
+/Energy.exe
+/versions/
+/dist/
+/.vs/
+/.vscode/
+.env
+.env.*
+*.pdb
+*.obj
+*.user
+__pycache__/
+*.pyc
